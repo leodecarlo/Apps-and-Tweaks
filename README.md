@@ -1,4 +1,4 @@
-# Apps and Tweaks
+# <img src="assets/apps-and-tweaks.svg" width="40" height="40" align="center" alt=""> Apps and Tweaks
 
 [Apps and Tweaks](https://github.com/orgs/Apps-and-Tweaks/repositories) brings together a Windows app for handwritten notes and Linux shortcuts for Rnote, Wacom tablets and displays.
 

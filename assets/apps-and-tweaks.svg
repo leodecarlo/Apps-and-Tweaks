@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>Apps and Tweaks</title>
+  <rect width="256" height="256" rx="48" fill="#10172c"/>
+  <rect x="34" y="54" width="64" height="64" rx="16" fill="#fcf9f1"/>
+  <rect x="116" y="54" width="106" height="64" rx="32" fill="#48e5c0"/>
+  <circle cx="190" cy="86" r="20" fill="#10172c"/>
+  <rect x="34" y="138" width="106" height="64" rx="32" fill="#a8a2ff"/>
+  <circle cx="66" cy="170" r="20" fill="#10172c"/>
+  <rect x="158" y="138" width="64" height="64" rx="16" fill="#fcf9f1"/>
+</svg>
